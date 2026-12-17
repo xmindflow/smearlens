@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smearlens"
+version = "1.0.0"
+description = "SmearLens: cell-guided region selection for bone marrow smears"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = [
+  "numpy", "pandas", "scikit-learn", "scipy", "opencv-python-headless", "openslide-python", "joblib",
+  "torch>=2.1", "timm>=0.9", "transformers>=4.56", "huggingface_hub", "pyarrow",
+]
+
+[project.optional-dependencies]
+figures = ["matplotlib"]
+data = ["idc-index"]
+atlas = ["cellpose>=4", "highdicom", "pydicom", "scikit-image", "safetensors"]
+
+[project.scripts]
+smearlens = "smearlens.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["smearlens*"]

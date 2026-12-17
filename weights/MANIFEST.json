@@ -1,0 +1,12 @@
+{
+ "release": "v1.0.0",
+ "sha256": {
+  "smearlens_heads.npz": "60a206c4cebda30eee8c69900c3e660ec39428a93c053e513a7e3f821931eeea",
+  "smearlens_atlas.pt": "bbdace43d09a53be7b7d66d47068bef3a9c800012abe3e98fbe9ae6b45956a25",
+  "cohort_a_regions.parquet": "3da4e8630eddba07f7d70a69399245e26345beb4ecc3d450c8eb136f0bbf05b3",
+  "cohort_a_downstream_tiles.parquet": "d17160ccf045094c4ef779617e7fcc6b09a2b784f8718d5ec1203f5770a20b7c",
+  "cohort_a_downstream_scores.parquet": "1aa4405a0d5d0c4241b93999c3050f735914b396262df579b7da7bc19d000acd",
+  "cohort_a_expert_myelogram.csv": "3be69227710a39ed7cae09c2e56d4cf8aad8dfc32175a8f7f5fa4eee7e46bd7c",
+  "cell_probes.npz": "55ef244cb38ae3d5ff6f7a9590982c9a59524039b912cd13f1dd07c116df6b4f"
+ }
+}
